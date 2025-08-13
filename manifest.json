@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Chatbot",
+  "description": "Ask AI about YouTube videos",
+  "version": "1.0",
+  "permissions": [
+    "identity",
+    "tabs",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://youtube-chatbot-307433217822.asia-south1.run.app/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube Chatbot"
+  },
+  "oauth2": {
+    "client_id": "307433217822-7gknao3kdka2226vt6car5bjk86is7su.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/youtube.force-ssl"
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

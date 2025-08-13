@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube Q&A with OAuth</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      width: 320px;
+      box-sizing: border-box;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+    #answer {
+      white-space: pre-wrap;
+      border: 1px solid #ccc;
+      padding: 8px;
+      min-height: 80px;
+      background-color: #fafafa;
+    }
+    hr {
+      margin: 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <button id="login-button">Login with Google</button>
+  <button id="logout-button" disabled>Logout</button>
+  <input type="text" id="youtube-url" placeholder="Enter YouTube URL" />
+  <textarea id="question" rows="3" placeholder="Ask your question"></textarea>
+  <button id="ask-button" disabled>Ask</button>
+  <hr/>
+  <div id="answer"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
